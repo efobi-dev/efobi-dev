@@ -1,5 +1,4 @@
 import { StartButton } from "../start";
-import { StatisticsCard } from "../statistics";
 
 export function CallToActionSection() {
 	return (
@@ -40,8 +39,6 @@ export function CallToActionSection() {
 						</div>
 					</div>
 				</div>
-				<div className="w-full my-16 md:my-20 lg:my-24" />
-				<StatisticsCard />
 			</div>
 		</section>
 	);
